@@ -1,0 +1,2 @@
+(function(){var b=document.querySelector('.navbtn'),m=document.querySelector('.menu');if(b&&m){b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});m.addEventListener('click',function(e){if(e.target.tagName==='A')m.classList.remove('open');});}
+document.querySelectorAll('form[data-form]').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var t=f.parentNode.querySelector('.thanks');if(t){t.hidden=false;f.hidden=true;}});});})();
